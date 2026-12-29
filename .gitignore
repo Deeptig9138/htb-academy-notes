@@ -1,0 +1,70 @@
+# ==========================================
+# VPN & Sensitive Credentials (NEVER COMMIT)
+# ==========================================
+*.ovpn
+*.pem
+*.key
+*.crt
+*.p12
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+.env
+*.env
+secrets.*
+credentials.*
+
+# ==========================================
+# Temporary Scan Outputs & Lab Artifacts
+# ==========================================
+*.gnmap
+*.nmap
+*.xml
+*.pcap
+*.pcapng
+*.cap
+*.hccapx
+*.hc22000
+*.hash
+*.potfile
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS & Editor Junk
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# VS Code / Editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# Python / Scripting Cache (for future scripts/)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
